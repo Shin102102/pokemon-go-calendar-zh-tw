@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:raidhour20261202
-DTSTAMP:20261130T072007Z
+DTSTAMP:20261201T151437Z
 SUMMARY:[RH] 雷吉鐸拉戈 團體戰約會
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/raidhour20261202/
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261209
-DTSTAMP:20261130T072007Z
+DTSTAMP:20261201T151437Z
 SUMMARY:[RH] Unannounced 團體戰約會
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/raidhour20261209/
@@ -54,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261216
-DTSTAMP:20261130T072007Z
+DTSTAMP:20261201T151437Z
 SUMMARY:[RH] 鳳王 團體戰約會
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/raidhour20261216/
@@ -70,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223
-DTSTAMP:20261130T072007Z
+DTSTAMP:20261201T151437Z
 SUMMARY:[RH] 洛奇亞 團體戰約會
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/raidhour20261223/
@@ -86,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230
-DTSTAMP:20261130T072007Z
+DTSTAMP:20261201T151437Z
 SUMMARY:[RH] 龍捲雲 (Therian Forme)\, 雷電雲 (Therian Forme)\, and 
  土地雲 (Therian Forme) 團體戰約會
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
