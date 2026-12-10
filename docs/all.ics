@@ -21,64 +21,8 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:tropical-paradise-2026
-DTSTAMP:20261209T103600Z
-SUMMARY:[E] Tropical Paradise
-DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
- ts/tropical-paradise-2026/
-URL:https://leekduck.com/events/tropical-paradise-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/tropical-parad
- ise-2026.jpg
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261208
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[E] Tropical Paradise
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:max-mondays-2026-12-07
-DTSTAMP:20261209T103600Z
-SUMMARY:[MM] 極巨化 單首龍 during 極巨星期一
-DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/even
- ts/max-mondays-2026-12-07/
-URL:https://leekduck.com/events/max-mondays-2026-12-07/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-ka
- nto.jpg
-DTSTART;TZID=Asia/Taipei:20261207T060000
-DTEND;TZID=Asia/Taipei:20261207T210000
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[MM] 極巨化 單首龍 during 極巨星期一
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega
- -edition_master-league-mega-edition-split-1
-DTSTAMP:20261209T103600Z
-SUMMARY:[GBL] Great League: 超級 Edition\, Ultra League: 超級 Edition
- \, and Master League: 超級 Edition | Daydream Destinations
-DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
- ts/gbl-daydream-destinations_great-league-超級-edition_ultra-league-
- 超級-edition_master-league-超級-edition-split-1/
-URL:https://leekduck.com/events/gbl-daydream-destinations_great-league-me
- ga-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/gobattle-great
- league-key.jpg
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261209
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[GBL] Great League: 超級 Edition\, Ultra League: 超級 Edi
- tion\, and Master League: 超級 Edition | Daydream Destinations
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mega-slowbro-in-mega-raids-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 超級 Slowbro in 超級 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/超級-slowbro-in-超級-團體戰-december-2026/
@@ -95,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regidrago-in-5-star-raid-battles-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 雷吉鐸拉戈 in 5-star 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/雷吉鐸拉戈-in-5-star-團體戰-battles-december-2026/
@@ -112,7 +56,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261209
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RH] 拉帝亞斯\, 拉帝歐斯\, 席多藍恩\, 勾帕路翁\, 
  代拉基翁\, 畢力吉翁\, 雷吉艾勒奇\, and 雷吉鐸拉戈 團
  體戰約會
@@ -132,7 +76,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-10
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[PSH] 姆克兒 聚焦時刻
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/pokemonspotlighthour2026-12-10/
@@ -149,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:december-communityday2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[CD] December 社群日 2026
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/december-communityday2026/
@@ -167,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-event-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[E] Pokémon Champions 慶典 活動 2026
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/pokemon-champions-慶典-活動-2026/
@@ -185,7 +129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-14
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[MM] 極巨化 伊布 during 極巨星期一
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/even
  ts/max-mondays-2026-12-14/
@@ -203,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-grea
  t-league-edition
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Great League: 超級 Edition and Mountain Cup: Great League
   Edition | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -224,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-gengar-in-mega-raids-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 超級 Gengar in 超級 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/超級-gengar-in-超級-團體戰-december-2026/
@@ -241,7 +185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-5-star-raid-battles-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] Pokémon Champions 慶典 5-star 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/pokemon-champions-慶典-5-star-團體戰-battles-december-2026/
@@ -259,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261216
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RH] 鳳王 團體戰約會
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/raidhour20261216/
@@ -275,7 +219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-geminids-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[E] Minior Showers: Geminids 2026
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/even
  ts/minior-showers-geminids-2026/
@@ -292,7 +236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-17
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[PSH] 冰寶 聚焦時刻
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/pokemonspotlighthour2026-12-17/
@@ -309,7 +253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clone-special-raid-day-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RD] Clone Special 團體戰日
 DESCRIPTION:Starts at 00:00\, ends at 23:59.\n\nhttps://leekduck.com/even
  ts/clone-special-團體戰-day-2026/
@@ -327,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2026-12-15
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[CYP] Choose Your Path: Daydream Destinations (December 15\, 2026
  )
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
@@ -347,7 +291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-21
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[MM] 極巨化 Alolan 穿山鼠 during 極巨星期一
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/even
  ts/max-mondays-2026-12-21/
@@ -365,7 +309,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great
  -league-edition
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Ultra League: 超級 Edition and Holiday Cup: Great League 
  Edition | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -386,7 +330,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ho-oh-in-5-star-raid-battles-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 鳳王 in 5-star 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/鳳王-in-5-star-團體戰-battles-december-2026/
@@ -403,7 +347,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-skarmory-in-mega-raids-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 超級 盔甲鳥 in 超級 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/超級-盔甲鳥-in-超級-團體戰-december-2026/
@@ -421,7 +365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RH] 洛奇亞 團體戰約會
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/raidhour20261223/
@@ -437,7 +381,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[PSH] 信使鳥 聚焦時刻
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/pokemonspotlighthour2026-12-24/
@@ -454,7 +398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[E] Chingling 孵化日
 DESCRIPTION:Starts at 11:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/chingling-hatch-day-2026/
@@ -471,7 +415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[E] Winter Holiday 2026
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/winter-holiday-2026/
@@ -488,7 +432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[MM] 極巨化 鯉魚王 during 極巨星期一
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/even
  ts/max-mondays-2026-12-28/
@@ -506,7 +450,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-grea
  t-league-edition
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Master League: 超級 Edition and Holiday Cup: Great League
   Edition | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -527,7 +471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lugia-in-5-star-raid-battles-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 洛奇亞 in 5-star 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/洛奇亞-in-5-star-團體戰-battles-december-2026/
@@ -545,7 +489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-glalie-in-mega-raids-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 超級 Glalie in 超級 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/超級-glalie-in-超級-團體戰-december-2026/
@@ -562,7 +506,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RH] 龍捲雲 (Therian Forme)\, 雷電雲 (Therian Forme)\, and 
  土地雲 (Therian Forme) 團體戰約會
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
@@ -580,7 +524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[PSH] Plusle and Minun 聚焦時刻
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/even
  ts/pokemonspotlighthour2026-12-31/
@@ -597,7 +541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:duolingo-timed-research-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[TR] Pokémon GO and Duolingo 限時調查
 DESCRIPTION:Starts at 10:00\, ends at 23:59.\n\nhttps://leekduck.com/even
  ts/duolingo-timed-research-2026/
@@ -615,7 +559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[CD] January 經典社群日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/january-communitydayclassic2027/
@@ -631,7 +575,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[E] New Year's 2027
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/new-years-2027/
@@ -648,7 +592,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GP] GO Pass: December
 DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/even
  ts/go-pass-december-2026/
@@ -666,7 +610,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega
  -edition_master-league-mega-edition-split-2
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Great League: 超級 Edition\, Ultra League: 超級 Edition
  \, and Master League: 超級 Edition | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -687,7 +631,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 暗影 帝牙盧卡 in 暗影 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/暗影-帝牙盧卡-in-暗影-團體戰-december-2026/
@@ -705,7 +649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 超級 列陣兵 in 超級 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/超級-列陣兵-in-超級-團體戰-december-2026/
@@ -723,7 +667,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-dec
  ember-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RB] 龍捲雲\, 雷電雲\, and 土地雲 (Therian Formes) in 5-
  star 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
@@ -744,7 +688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RD] Super 超級 團體戰日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/super-超級-團體戰-day-january-2027/
@@ -762,7 +706,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_fighting-cup-grea
  t-league-edition
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Great League: 超級 Edition and Fighting Cup: Great League
   Edition | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -783,7 +727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-x-adidas-2026
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[R] adidas × Pokémon 限時調查
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/pokemon-x-adidas-2026/
@@ -800,7 +744,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[CD] January 社群日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/january-communityday2027/
@@ -816,7 +760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-12
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[CYP] Choose Your Path: Daydream Destinations (January 12\, 2027)
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/choose-your-path-daydream-destinations-2027-01-12/
@@ -836,7 +780,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-
  league-edition
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Ultra League: 超級 Edition and Jungle Cup: Great League E
  dition | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -857,7 +801,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-battle-day-january-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[MB] 極巨對戰日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/max-battle-day-january-2027/
@@ -874,7 +818,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_master-league
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Master League: 超級 Edition and Master League | Daydream 
  Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -894,7 +838,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RD] Super 超級 團體戰日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/super-超級-團體戰-day-january-30-2027/
@@ -911,7 +855,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-26
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[CYP] Choose Your Path: Daydream Destinations (January 26\, 2027)
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/choose-your-path-daydream-destinations-2027-01-26/
@@ -931,7 +875,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega
  -edition_master-league-mega-edition-split-3
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Great League: 超級 Edition\, Ultra League: 超級 Edition
  \, and Master League: 超級 Edition | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -952,7 +896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[CD] February 社群日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/february-communityday2027/
@@ -968,7 +912,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_master-league
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Great League: 超級 Edition and Master League | Daydream D
  estinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -988,7 +932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[RD] 團體戰日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/團體戰-day-february-2027/
@@ -1006,7 +950,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-le
  ague-edition_2027-go-euic-cup
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Ultra League: 超級 Edition\, Love Cup: Great League Editi
  on\, and 2027 GO EUIC Cup | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -1027,7 +971,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[PGT] Pokémon GO Tour: Alola - Kaohsiung 2027
 DESCRIPTION:Starts at 01:00\, ends at 09:00.\n\nhttps://leekduck.com/even
  ts/pokemon-go-tour-alola-kaohsiung-2027/
@@ -1045,7 +989,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[PGT] Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
 DESCRIPTION:Starts at 09:00\, ends at 11:00.\n\nhttps://leekduck.com/even
  ts/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/
@@ -1064,7 +1008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[PGT] Pokémon GO Tour: Alola - Los Angeles 2027
 DESCRIPTION:Starts at 17:00\, ends at 01:00.\n\nhttps://leekduck.com/even
  ts/pokemon-go-tour-alola-los-angeles-2027/
@@ -1082,7 +1026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-02-16
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[CYP] Choose Your Path: Daydream Destinations (February 16\, 2027
  )
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
@@ -1102,7 +1046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[PGT] Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
 DESCRIPTION:Starts at 02:00\, ends at 04:00.\n\nhttps://leekduck.com/even
  ts/ultra-night-pokemon-go-tour-alola-los-angeles-2027/
@@ -1123,7 +1067,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-g
  reat-league-edition_2027-go-euic-cup
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Master League: 超級 Edition\, 超級 Catch Cup: Great Lea
  gue Edition\, and 2027 GO EUIC Cup | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/even
@@ -1144,7 +1088,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[PGT] Pokémon GO Tour: Alola - 全球 2027
 DESCRIPTION:Starts at 10:00\, ends at 18:00.\n\nhttps://leekduck.com/even
  ts/pokemon-go-tour-alola-全球-2027/
@@ -1162,7 +1106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:season-25-daydream-destinations
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[S] Daydream Destinations
 DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/even
  ts/賽季-25-daydream-destinations/
@@ -1181,7 +1125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega
  -edition_master-league-mega-edition_mega-catch-cup-great-league-edition
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[GBL] Great League: 超級 Edition\, Ultra League: 超級 Edition
  \, Master League: 超級 Edition\, and 超級 Catch Cup: Great League Ed
  ition | Daydream Destinations
@@ -1206,7 +1150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[E] Minior Showers: Eta Aquariids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/even
  ts/minior-showers-eta-aquariids-2027/
@@ -1223,7 +1167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[E] Minior Showers: Southern Delta Aquariids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/even
  ts/minior-showers-southern-delta-aquariids-2027/
@@ -1241,7 +1185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
-DTSTAMP:20261209T103600Z
+DTSTAMP:20261210T135307Z
 SUMMARY:[E] Minior Showers: Perseids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/even
  ts/minior-showers-perseids-2027/
