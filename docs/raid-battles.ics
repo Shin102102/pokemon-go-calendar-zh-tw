@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mega-gengar-in-mega-raids-december-2026
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[RB] 超級 Gengar in 超級 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/超級-gengar-in-超級-團體戰-december-2026/
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-5-star-raid-battles-december-2026
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[RB] Pokémon Champions 慶典 5-star 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/pokemon-champions-慶典-5-star-團體戰-battles-december-2026/
@@ -57,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ho-oh-in-5-star-raid-battles-december-2026
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[RB] 鳳王 in 5-star 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/鳳王-in-5-star-團體戰-battles-december-2026/
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-skarmory-in-mega-raids-december-2026
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[RB] 超級 盔甲鳥 in 超級 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/超級-盔甲鳥-in-超級-團體戰-december-2026/
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lugia-in-5-star-raid-battles-december-2026
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[RB] 洛奇亞 in 5-star 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/洛奇亞-in-5-star-團體戰-battles-december-2026/
@@ -110,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-glalie-in-mega-raids-december-2026
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[RB] 超級 Glalie in 超級 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/超級-glalie-in-超級-團體戰-december-2026/
@@ -127,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[RB] 暗影 帝牙盧卡 in 暗影 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/暗影-帝牙盧卡-in-暗影-團體戰-december-2026/
@@ -145,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[RB] 超級 列陣兵 in 超級 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
  ts/超級-列陣兵-in-超級-團體戰-december-2026/
@@ -163,7 +163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-dec
  ember-2026
-DTSTAMP:20261214T132002Z
+DTSTAMP:20261215T190314Z
 SUMMARY:[RB] 龍捲雲\, 雷電雲\, and 土地雲 (Therian Formes) in 5-
  star 團體戰
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
@@ -179,6 +179,126 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[RB] 龍捲雲\, 雷電雲\, and 土地雲 (Therian Formes) i
  n 5-star 團體戰
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-latios-in-mega-raids-january-2027
+DTSTAMP:20261215T190314Z
+SUMMARY:[RB] 超級 拉帝歐斯 in 超級 團體戰
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
+ ts/超級-拉帝歐斯-in-超級-團體戰-january-2027/
+URL:https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-latios-me
+ ga-latias.jpg
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270113
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RB] 超級 拉帝歐斯 in 超級 團體戰
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-latias-in-mega-raids-january-2027
+DTSTAMP:20261215T190314Z
+SUMMARY:[RB] 超級 拉帝亞斯 in 超級 團體戰
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
+ ts/超級-拉帝亞斯-in-超級-團體戰-january-2027/
+URL:https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-latios-me
+ ga-latias.jpg
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270120
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RB] 超級 拉帝亞斯 in 超級 團體戰
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-mawile-in-mega-raids-january-2027
+DTSTAMP:20261215T190314Z
+SUMMARY:[RB] 超級 大嘴娃 in 超級 團體戰
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
+ ts/超級-大嘴娃-in-超級-團體戰-january-2027/
+URL:https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.j
+ pg
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270127
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RB] 超級 大嘴娃 in 超級 團體戰
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027
+DTSTAMP:20261215T190314Z
+SUMMARY:[RB] 雷公\, 炎帝\, and 水君 in 5-star 團體戰
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
+ ts/雷公-炎帝-水君-in-5-star-團體戰-battles-january-2027/
+URL:https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battl
+ es-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/ultrabonusbeas
+ ts.jpg
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270127
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RB] 雷公\, 炎帝\, and 水君 in 5-star 團體戰
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shadow-palkia-in-shadow-raids-january-2027
+DTSTAMP:20261215T190314Z
+SUMMARY:[RB] 暗影 帕路奇亞 in 暗影 團體戰
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
+ ts/暗影-帕路奇亞-in-暗影-團體戰-january-2027/
+URL:https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-202
+ 7/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270203
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RB] 暗影 帕路奇亞 in 暗影 團體戰
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-steelix-in-mega-raids-january-2027
+DTSTAMP:20261215T190314Z
+SUMMARY:[RB] 超級 Steelix in 超級 團體戰
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
+ ts/超級-steelix-in-超級-團體戰-january-2027/
+URL:https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.j
+ pg
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270203
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RB] 超級 Steelix in 超級 團體戰
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reshiram-in-5-star-raid-battles-january-2027
+DTSTAMP:20261215T190314Z
+SUMMARY:[RB] 萊希拉姆 in 5-star 團體戰
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/even
+ ts/萊希拉姆-in-5-star-團體戰-battles-january-2027/
+URL:https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2
+ 027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/reshiram.jpg
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270203
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RB] 萊希拉姆 in 5-star 團體戰
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
