@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261215T190314Z
+DTSTAMP:20261216T112736Z
 SUMMARY:[CD] 木守宮 經典社群日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/january-communitydayclassic2027/
@@ -40,23 +40,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261215T190314Z
-SUMMARY:[CD] January 社群日
+DTSTAMP:20261216T112736Z
+SUMMARY:[CD] 炭小侍 社群日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/january-communityday2027/
 URL:https://leekduck.com/events/january-communityday2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/cd-default.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images
+ /2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg
 DTSTART;TZID=Asia/Taipei:20270116T140000
 DTEND;TZID=Asia/Taipei:20270116T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[CD] January 社群日
+DESCRIPTION:[CD] 炭小侍 社群日
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261215T190314Z
+DTSTAMP:20261216T112736Z
 SUMMARY:[CD] February 社群日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/february-communityday2027/
