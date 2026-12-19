@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Chingling 孵化日
 DESCRIPTION:Starts at 11:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/chingling-hatch-day-2026/
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Winter Holiday 2026
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/winter-holiday-2026/
@@ -56,7 +56,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] New Year's 2027
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/new-years-2027/
@@ -73,7 +73,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Winter Marathon: Warming Up
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/winter-marathon-warming-up-2027/
@@ -91,13 +91,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Gone Fishing
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/even
  ts/gone-fishing-2027/
 URL:https://leekduck.com/events/gone-fishing-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default
- -img.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images
+ /2027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270126
 BEGIN:VALARM
@@ -108,7 +108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Minior Showers: Eta Aquariids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/even
  ts/minior-showers-eta-aquariids-2027/
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Minior Showers: Southern Delta Aquariids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/even
  ts/minior-showers-southern-delta-aquariids-2027/
@@ -143,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
-DTSTAMP:20261218T044406Z
+DTSTAMP:20261219T043630Z
 SUMMARY:[E] Minior Showers: Perseids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/even
  ts/minior-showers-perseids-2027/
