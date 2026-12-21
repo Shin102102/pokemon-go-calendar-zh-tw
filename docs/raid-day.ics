@@ -21,26 +21,8 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:clone-special-raid-day-2026
-DTSTAMP:20261220T042424Z
-SUMMARY:[RD] Clone Special 團體戰日
-DESCRIPTION:Starts at 00:00\, ends at 23:59.\n\nhttps://leekduck.com/even
- ts/clone-special-團體戰-day-2026/
-URL:https://leekduck.com/events/clone-special-raid-day-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images
- /2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026
- .jpg
-DTSTART;TZID=Asia/Taipei:20261219T000000
-DTEND;TZID=Asia/Taipei:20261219T235900
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[RD] Clone Special 團體戰日
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:froslass-super-mega-raid-day-2027
-DTSTAMP:20261220T042424Z
+DTSTAMP:20261221T045116Z
 SUMMARY:[RD] Froslass Super 超級 團體戰日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/froslass-super-超級-團體戰-day-2027/
@@ -57,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027
-DTSTAMP:20261220T042424Z
+DTSTAMP:20261221T045116Z
 SUMMARY:[RD] Super 超級 團體戰日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/super-超級-團體戰-day-january-30-2027/
@@ -74,7 +56,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027
-DTSTAMP:20261220T042424Z
+DTSTAMP:20261221T045116Z
 SUMMARY:[RD] 團體戰日
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/even
  ts/團體戰-day-february-2027/
